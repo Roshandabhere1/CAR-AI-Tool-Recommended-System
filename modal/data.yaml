@@ -1,0 +1,15 @@
+path: /home/roshan/Desktop/Machine Test /dataset
+
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 6
+names:
+  - Glass Brack
+  - Right Door Damage 
+  - Left Door Damage 
+  - Front Damage
+  - Back Damage
+  - Dent
+
